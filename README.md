@@ -3429,6 +3429,9 @@ European Conf. Computer Vision (ECCV), 2026.
 
 <a name="drivers"></a>
 ## Drivers
+
+[Event camera software comparision table](https://github.com/SensorsINI/jaer#event-camera-software-comparison) (from jAER).
+
 - [jAER](https://github.com/SensorsINI/jaer/#readme). *Cross-platform (Linux, Windows, MacOS) desktop application for event cameras and silicon cochleas from most manufacturers. (Major 2026 refactoring)*
 - [neuromorphic-drivers](https://github.com/neuromorphicsystems/neuromorphic-drivers#direct-memory-access). *Python and fast Rust USB interfacing for real time event camera use*.
 - [dv-processing](https://gitlab.com/inivation/dv/dv-processing). *C++ and Python library for iniVation event cameras; current replacement for libcaer*. [Docs](https://dv-processing.inivation.com/master/index.html).
