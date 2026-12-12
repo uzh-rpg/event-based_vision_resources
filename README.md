@@ -2,6 +2,7 @@
 
 <a name="upcoming-events"></a>
 # Upcoming Events and Paper Calls
+- [EVS 2027: Event Vision School 2027](https://event-driven-vision-school.github.io/event-driven-school.github.io/), May 16-22, Loano 2 Village | Loano Italy.
 - [ACCV 2026 Workshop on on Advances in Event-based Computer Vision](https://app.notion.com/p/keio-univ/Call-for-Papers-AECV-2026-0d7ccea98d4d4b18947048d81ba46937)
 - [IET Image Processing Special Issue on "Event-Based Cameras and Image Processing: Applications, Benchmarks, and Future Directions"](https://ietresearch.onlinelibrary.wiley.com/hub/journal/17519667/homepage/call-for-papers/si-2026-000275), paper submission until November 30, 2026.
 - **[Past Events](#past-events)**
