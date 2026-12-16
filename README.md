@@ -3447,6 +3447,7 @@ European Conf. Computer Vision (ECCV), 2026.
 - [OpenEB](https://github.com/prophesee-ai/openeb). *Prophesee's own open-source SDK, not a third-party MetaVision alternative.* It is the open modules of Metavision SDK (Base, Core, Core ML, Stream, UI, HAL) plus the Prophesee camera plugin. Use it to stream from Prophesee cameras and build plugins without the commercial Metavision SDK / SDK 5 PRO. [Docs](https://docs.prophesee.ai/stable/installation/linux_openeb.html). Also listed under [Software / Algorithms](#software-algorithms).
 - [CeleX5 ROS Wrapper](https://github.com/kehanXue/CeleX5-ROS) (historical). ROS tools for the CeleX5-MP 1280×800 sensor. CelePixel cameras are no longer sold; [celepixel.com](http://www.celepixel.com) is gone. CelePixel was acquired by Will Semiconductor / OmniVision. Remaining code: [CelePixel on GitHub](https://github.com/CelePixel).
 - [PyAER](https://github.com/duguyue100/pyaer) A lightweight python wrapper of Inivations's libcaer; used for e.g. [Dextra](https://github.com/SensorsINI/dextra-roshambo-python) and [Trixsy](https://github.com/SensorsINI/joker-network) robots and [PDAVIS e2p demo](https://github.com/SensorsINI/e2p).
+- [EvHandy](https://github.com/HYLZ-2019/EvHandy) Android APP for convenient event acquisition and management. Currently supports Prophesee EVK4.
 
 <a name="synchronization"></a>
 ## Synchronization
