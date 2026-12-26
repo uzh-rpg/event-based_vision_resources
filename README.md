@@ -3220,6 +3220,9 @@ IEEE Robotics and Automation Letters (RA-L), 2021. [Dataset](http://rpg.ifi.uzh.
 - [Wang et al., IROS 2021 (SHEF)](#Wang21iros), *Stereo Hybrid Event-Frame (SHEF) Cameras for 3D Perception*, [Project Page](https://github.com/ziweiWWANG/SHEF).
 - [Gao et al., RAL 2022](#Gao22ral), *VECtor: A Versatile Event-Centric Benchmark for Multi-Sensor SLAM*.
 - [Chaney et al., CVPRW 2023](#Chaney23cvprw), *M3ED: Multi-Robot, Multi-Sensor, Multi-Environment Event Dataset*
+- <a name="Dachraoui26arxiv"></a>Dachraoui, J., El Moudni, A., Planterose, E., Kramm, S., Laghmara, H., Morbidi, F., Boutteau, R.,  
+*[SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception](https://arxiv.org/abs/2612.26043)*,  
+arXiv:2612.26043, 2026. [Dataset](https://litis-spectra.univ-rouen.fr/).
 - [Rodriguez et al., ECCV 2026](#Rodriguez26eccv), *E-MOTION: A Dataset for Event-Based Scene Flow Estimation with Independent Moving Objects*
 
 ## Obstacle Avoidance 
@@ -3338,6 +3341,7 @@ IEEE Trans. Robot. (TRO), 2024.
 - <a name="nkrumah24sensors_data"></a>Nkrumah, I., and Moshrefizadeh, M.,  Tahri, O., Blasch, E., Palaniappan, K., AliAkbarpour, H.,  
 *[Aerial Imagery and Remote Sensing Dataset](https://drive.google.com/drive/folders/1CKPIBZYMAyOgIsD9pp3pvewiikfQfXwE)* introduced with the paper *[EC-WAMI: Event Camera-Based Pose Optimization in Remote Sensing and Wide-Area Motion Imagery](https://www.mdpi.com/1424-8220/24/23/7493)*,  
 Sensors, 2024.
+- [SPECTRA dataset](https://litis-spectra.univ-rouen.fr/) associated to the paper [Dachraoui et al., arXiv 2026](#Dachraoui26arxiv).
 - <a href="https://kelvins.esa.int/elope/"> ESA ELOPE: Event-based Lunar Optical Flow Egomotion Estimation Challenge.</a>
 
 ## Segmentation
